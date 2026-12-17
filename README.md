@@ -104,6 +104,7 @@ Pucho/
 ├── build.sh          # Build script
 ├── Package.swift     # Swift package manifest
 ├── AppIcon.icns      # Application icon
+├── pucho-preview.jpg # README preview image
 └── README.md         # This file
 ```
 
