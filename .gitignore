@@ -21,3 +21,9 @@ Pucho.app/
 # Temporary files
 tmp/
 temp/
+
+# Images (personal photos, screenshots)
+*.png
+*.jpg
+*.jpeg
+!pucho-preview.jpg

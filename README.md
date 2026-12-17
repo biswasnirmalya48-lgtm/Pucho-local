@@ -1,5 +1,7 @@
 # Pucho - Local AI Chat App for Mac
 
+![Pucho](pucho-preview.jpg)
+
 Pucho is a macOS chat application that connects to your local Ollama instance. All processing happens on your Mac - no cloud, no internet connection required.
 
 ## Requirements
