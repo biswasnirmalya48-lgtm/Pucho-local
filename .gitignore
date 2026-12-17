@@ -1,0 +1,23 @@
+# Build artifacts
+.build/
+Pucho.app/
+
+# macOS files
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+
+# Swift build files
+*.dSYM.zip
+*.dSYM
+
+# Log files
+*.log
+
+# User data (chat history, etc.)
+*.json
+!Sources/
+
+# Temporary files
+tmp/
+temp/
